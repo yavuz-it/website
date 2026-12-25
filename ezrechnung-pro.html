@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ezRechnung Pro &ndash; E-Rechnung f&uuml;r Bau &amp; Handwerk | Yavuz IT</title>
-<meta name="description" content="ezRechnung Pro: XRechnung und ZUGFeRD für Bauunternehmer und Handwerksbetriebe, individuell eingerichtet. Preis auf Anfrage.">
+<title>ezRechnung Pro &ndash; Rechnungen, E-Rechnung &amp; Auftragsverwaltung | Yavuz IT</title>
+<meta name="description" content="ezRechnung Pro für Windows: Angebote, Aufträge, Abschlags- und Schlussrechnungen, Mahnwesen und E-Rechnung (XRechnung, ZUGFeRD) für Bau und Handwerk. Preis auf Anfrage.">
 <style>
   @font-face {
     font-family: 'Yavuz Orbit E';
@@ -185,6 +185,11 @@
   .tag { background: var(--ink); color: var(--gold); border-radius: 99px; padding: 0.4rem 1rem; font-size: 0.85rem; }
   .price.ask { font-size: 2.2rem; }
   .pricing-card .lead { color: rgba(255,255,255,0.65); font-size: 0.92rem; line-height: 1.7; margin: 1rem 0 1.6rem; }
+  .card-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.4rem; }
+  .card-list li { font-size: 0.86rem; color: var(--muted); line-height: 1.5; padding-left: 1.1rem; position: relative; }
+  .card-list li::before { content: "\2713"; color: var(--gold-dark); position: absolute; left: 0; }
+  .demo-card { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--gold); border-radius: var(--radius); padding: 2rem; margin-top: 2rem; max-width: 560px; }
+  .demo-meta { font-size: 0.85rem; color: var(--muted); margin-top: 0.9rem; }
   .btn-ghost { display: block; width: 100%; margin-top: 0.7rem; padding: 0.9rem; border-radius: 10px; font-size: 0.92rem; text-align: center; border: 1.5px solid rgba(245,196,0,0.3); color: var(--gold); transition: border-color 0.2s; }
   .btn-ghost:hover { border-color: var(--gold); }
 </style>
@@ -206,18 +211,18 @@
 <div class="hero">
   <div class="hero-badge">F&uuml;r Bauunternehmer &amp; Handwerker</div>
   <h1>ezRechnung <em>Pro</em></h1>
-  <p>E-Rechnungen, die zu Ihrem Betrieb passen &ndash; individuell eingerichtet f&uuml;r Bau und Handwerk. Normkonform, ohne Abo-Falle, mit pers&ouml;nlichem Ansprechpartner.</p>
+  <p>Angebote, Auftr&auml;ge und E-Rechnungen f&uuml;r Bau und Handwerk &ndash; in einem Windows-Programm. Ihre Daten bleiben auf Ihrem eigenen Rechner.</p>
   <div class="hero-btns">
-    <a href="#anfrage" class="btn-primary">Preis anfragen &rarr;</a>
-    <a href="index.html#ezrechnung" class="btn-secondary">Zu ezRechnung</a>
+    <a href="#demo" class="btn-primary">30 Tage kostenlos testen &darr;</a>
+    <a href="#anfrage" class="btn-secondary">Preis anfragen</a>
   </div>
 </div>
 
 <div class="trust">
   <div class="trust-item">&#10003; XRechnung 3.0</div>
   <div class="trust-item">&#10003; ZUGFeRD</div>
-  <div class="trust-item">&#10003; Individuell eingerichtet</div>
-  <div class="trust-item">&#10003; Preis auf Anfrage</div>
+  <div class="trust-item">&#10003; Abschlags- &amp; Schlussrechnung</div>
+  <div class="trust-item">&#10003; Daten lokal gespeichert</div>
 </div>
 
 <section id="pflicht">
@@ -234,22 +239,35 @@
 
 <section id="leistungen-pro" style="background:var(--surface);max-width:100%;padding:4.5rem 2.5rem;">
 <div style="max-width:900px;margin:0 auto;">
-  <div class="section-label">Was Sie bekommen</div>
-  <h2>ezRechnung Pro im &Uuml;berblick</h2>
-  <p>Alles, was Sie f&uuml;r rechtssichere elektronische Rechnungen brauchen &ndash; auf Ihren Betrieb zugeschnitten.</p>
-  <div class="features-grid">
-    <div class="feature-card"><div class="feature-icon">&#129534;</div><h3>XRechnung &amp; ZUGFeRD</h3><p>Normkonforme E-Rechnungen f&uuml;r Gesch&auml;ftskunden und Beh&ouml;rden &ndash; auf Basis von ezRechnung.</p></div>
-    <div class="feature-card"><div class="feature-icon">&#128736;</div><h3>Individuell eingerichtet</h3><p>Ich richte die L&ouml;sung f&uuml;r Ihren Betrieb ein &ndash; mit Firmendaten, Logo und Ihren Vorlagen.</p></div>
-    <div class="feature-card"><div class="feature-icon">&#128101;</div><h3>Mehrere Arbeitspl&auml;tze</h3><p>B&uuml;ro und Mitarbeiter arbeiten mit derselben Datenbasis &ndash; abgestimmt auf Ihre Betriebsgr&ouml;&szlig;e.</p></div>
-    <div class="feature-card"><div class="feature-icon">&#128199;</div><h3>Kundenstamm</h3><p>Auftraggeber und Kunden einmal anlegen und f&uuml;r jede Rechnung wiederverwenden.</p></div>
-    <div class="feature-card"><div class="feature-icon">&#128196;</div><h3>PDF mit Ihrem Logo</h3><p>Professionelle Rechnungen im Design Ihres Betriebs &ndash; auf Knopfdruck.</p></div>
-    <div class="feature-card"><div class="feature-icon">&#129309;</div><h3>Pers&ouml;nlicher Ansprechpartner</h3><p>Einrichtung und Support aus einer Hand &ndash; direkt beim Entwickler.</p></div>
+  <div class="section-label">Funktionen</div>
+  <h2>Alles in einem Programm</h2>
+  <p>Vom Angebot bis zur Mahnung &ndash; f&uuml;r Bauunternehmer und Handwerksbetriebe gemacht.</p>
+  <div class="features-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+    <div class="feature-card"><div class="feature-icon">&#129534;</div><h3>E-Rechnung</h3><ul class="card-list"><li>XRechnung 3.0 und ZUGFeRD (EN&nbsp;16931) als PDF mit eingebettetem XML</li><li>Pr&uuml;fung der Pflichtangaben vor dem Export</li><li>Leitweg-ID f&uuml;r Rechnungen an Beh&ouml;rden</li><li>Erzeugte Dateien mit dem KoSIT-Validator gepr&uuml;ft</li><li>Versand per E-Mail-Programm (Outlook, Thunderbird u.&nbsp;a.) &ndash; ohne SMTP-Einrichtung</li></ul></div>
+    <div class="feature-card"><div class="feature-icon">&#128221;</div><h3>Angebot &rarr; Auftrag &rarr; Rechnung</h3><ul class="card-list"><li>Positionen werden Schritt f&uuml;r Schritt &uuml;bernommen</li><li>Artikel und Leistungen mit Einheiten (Stk., Std., Tag, m, m&sup2;, m&sup3;, kg, pauschal)</li><li>Bearbeiten, solange nicht best&auml;tigt</li><li>Stornorechnungen (Gutschriften) und PDF-Druck</li></ul></div>
+    <div class="feature-card"><div class="feature-icon">&#127959;</div><h3>Abschlags- &amp; Schlussrechnungen</h3><ul class="card-list"><li>Abschl&auml;ge werden je Projekt automatisch gez&auml;hlt</li><li>Die Schlussrechnung zieht alle Abschl&auml;ge selbst ab &ndash; mit Nummer, Datum und Umsatzsteuer</li><li>Alte Rechnungen aus einem fr&uuml;heren Programm nachtr&auml;glich erfassen</li><li>Zuordnung zu Projekten bzw. Bauvorhaben</li></ul></div>
+    <div class="feature-card"><div class="feature-icon">&#128119;</div><h3>F&uuml;r Bau &amp; Handwerk</h3><ul class="card-list"><li>Mehrere Steuers&auml;tze, Kleinunternehmer (&sect;&nbsp;19 UStG)</li><li>Steuerschuldnerschaft des Leistungsempf&auml;ngers (&sect;&nbsp;13b UStG)</li><li>Zwischensummen, Rabatte, Skonto und Einbeh&auml;lte</li><li>Frei festlegbare Gesamtsumme unter den Positionen</li></ul></div>
+    <div class="feature-card"><div class="feature-icon">&#128276;</div><h3>Zahlungen &amp; Mahnwesen</h3><ul class="card-list"><li>Zahlung mit tats&auml;chlich bezahltem Betrag und Datum best&auml;tigen</li><li>Dreistufig: Zahlungserinnerung, 1. und 2. Mahnung</li><li>Fristen, Mahngeb&uuml;hren, Verzugszinsen und Pauschale</li><li>Mahnung als PDF oder E-Mail-Entwurf; &Uuml;bersicht offener Rechnungen</li></ul></div>
+    <div class="feature-card"><div class="feature-icon">&#128260;</div><h3>Wiederkehrende Rechnungen</h3><ul class="card-list"><li>Rechnungen und Ausgaben f&uuml;r Wartung, Miete oder Abos automatisch anlegen</li><li>Monatlich, viertelj&auml;hrlich, halbj&auml;hrlich oder j&auml;hrlich</li><li>Entstehen als Entwurf &ndash; vor dem Versand pr&uuml;fen</li><li>Verpasste Termine werden ohne Doppelrechnungen nachgeholt</li></ul></div>
+    <div class="feature-card"><div class="feature-icon">&#128274;</div><h3>Archiv &amp; Datensicherheit</h3><ul class="card-list"><li>Festschreiben und Archivieren mit Pr&uuml;fsummen-Kette &ndash; sp&auml;tere &Auml;nderungen fallen auf</li><li>Festschreibung beim E-Rechnungs-Export optional</li><li>Daten bleiben lokal gespeichert, keine Cloud n&ouml;tig</li></ul></div>
+    <div class="feature-card"><div class="feature-icon">&#128421;</div><h3>Einfach starten &amp; im Netzwerk</h3><ul class="card-list"><li>Windows-Installer ohne Einrichtungsaufwand</li><li>Netzwerkbetrieb: ein Rechner als Server, weitere Arbeitspl&auml;tze im Browser</li><li>Firmendaten, Logo, Nummernkreise und Textbausteine anpassbar</li><li>Ausf&uuml;hrliches Administrator-Handbuch liegt bei</li></ul></div>
   </div>
   <div class="section-label" style="margin-top:3rem;">Ideal f&uuml;r</div>
   <div class="tags" style="margin-top:0.6rem;">
     <span class="tag">Bauunternehmen</span><span class="tag">Elektro</span><span class="tag">Sanit&auml;r &amp; Heizung</span><span class="tag">Maler &amp; Lackierer</span><span class="tag">Dachdecker</span><span class="tag">Zimmerei</span><span class="tag">Garten- &amp; Landschaftsbau</span>
   </div>
 </div>
+</section>
+
+<section id="demo">
+  <div class="section-label">Testversion</div>
+  <h2>30 Tage kostenlos testen</h2>
+  <p>Laden Sie ezRechnung Pro herunter und probieren Sie es 30 Tage lang in Ruhe in Ihrem Betrieb aus.</p>
+  <div class="demo-card">
+    <a href="https://github.com/yavuz-it/website/releases/download/v2.15.1/ezRechnung-Pro-Setup-2.15.1.exe" class="btn-primary" download>&#11015; ezRechnung Pro herunterladen</a>
+    <p class="demo-meta">Version 2.15.1 &middot; Windows-Installer (.exe)</p>
+    <p class="note" style="margin-top:1rem;">Hinweis: Beim Start des Installers zeigt Windows eventuell die Meldung &bdquo;Der Computer wurde durch Windows gesch&uuml;tzt&ldquo;. Klicken Sie dann auf <em>Weitere Informationen</em> und anschlie&szlig;end auf <em>Trotzdem ausf&uuml;hren</em>. Der Download wird &uuml;ber GitHub bereitgestellt.</p>
+  </div>
 </section>
 
 <section id="anfrage">

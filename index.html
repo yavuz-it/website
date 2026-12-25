@@ -3,11 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yavuz IT</title>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<title>Yavuz IT – Software &amp; Webdesign</title>
+<meta name="description" content="Yavuz IT: Software wie ezRechnung (XRechnung &amp; ZUGFeRD), ezRechnung Pro für Bau und Handwerk sowie Webdesign aus Ehningen.">
 <style>
+  @font-face {
+    font-family: 'Yavuz Orbit E';
+    src: url('YavuzOrbitE-Regular.otf') format('opentype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+  }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
+    --font: 'Yavuz Orbit E', system-ui, -apple-system, 'Segoe UI', sans-serif;
     --ink: #0d0d0d;
     --ink2: #2a2a2a;
     --muted: #666;
@@ -20,7 +28,7 @@
     --border-gold: rgba(245,196,0,0.3);
     --radius: 14px;
   }
-  body { font-family: 'Space Grotesk', sans-serif; color: var(--ink); background: #fff; line-height: 1.6; }
+  body { font-family: var(--font); color: var(--ink); background: #fff; line-height: 1.6; }
   a { text-decoration: none; color: inherit; }
 
   /* NAV */
@@ -31,7 +39,7 @@
     position: sticky; top: 0; z-index: 100;
   }
   .logo img { height: 52px; width: auto; display: block; }
-  .nav-links { display: flex; gap: 2rem; font-size: 0.9rem; color: var(--ink2); }
+  .nav-links { display: flex; gap: 1.6rem; font-size: 0.9rem; color: var(--ink2); }
   .nav-links a:hover { color: var(--gold-dark); }
   .nav-cta {
     background: var(--gold); color: var(--ink); padding: 0.55rem 1.3rem;
@@ -59,7 +67,7 @@
   }
   .hero-badge::before { content: ''; width: 6px; height: 6px; background: var(--gold); border-radius: 50%; animation: pulse 2s infinite; }
   @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
-  h1 { font-family: 'Syne', sans-serif; font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 800; line-height: 1.1; letter-spacing: -1.5px; margin-bottom: 1.2rem; color: #fff; }
+  h1 { font-family: var(--font); font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.5px; margin-bottom: 1.2rem; color: #fff; }
   h1 em { font-style: normal; color: var(--gold); }
   .hero p { font-size: 1.1rem; color: rgba(255,255,255,0.65); max-width: 540px; margin: 0 auto 2.2rem; line-height: 1.7; }
   .hero-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
@@ -84,7 +92,7 @@
   /* SECTIONS */
   section { padding: 4.5rem 2.5rem; max-width: 900px; margin: 0 auto; }
   .section-label { font-size: 0.75rem; font-weight: 700; color: var(--gold-dark); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 0.6rem; }
-  h2 { font-family: 'Syne', sans-serif; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.8px; margin-bottom: 0.8rem; }
+  h2 { font-family: var(--font); font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.3px; margin-bottom: 0.8rem; }
   h2 + p { color: var(--muted); font-size: 1rem; max-width: 540px; }
 
   /* FEATURES */
@@ -117,7 +125,7 @@
   .screen-total { background: rgba(245,196,0,0.12); border: 1px solid rgba(245,196,0,0.2); border-radius: 6px; padding: 0.6rem; margin-top: 0.8rem; display: flex; justify-content: space-between; align-items: center; }
   .screen-total .label { color: rgba(255,255,255,0.6); font-size: 0.78rem; }
   .screen-total .amount { color: var(--gold); font-weight: 700; font-size: 1rem; font-family: monospace; }
-  .product-info h3 { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; margin-bottom: 0.8rem; color: #fff; }
+  .product-info h3 { font-family: var(--font); font-size: 1.5rem; font-weight: 800; margin-bottom: 0.8rem; color: #fff; }
   .product-info p { color: rgba(255,255,255,0.6); font-size: 0.93rem; margin-bottom: 1.5rem; line-height: 1.7; }
   .check-list { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
   .check-list li { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; color: rgba(255,255,255,0.75); }
@@ -130,7 +138,7 @@
     box-shadow: 0 4px 40px rgba(0,0,0,0.15);
   }
   .pricing-badge { background: rgba(245,196,0,0.15); color: var(--gold); border: 1px solid rgba(245,196,0,0.3); display: inline-block; padding: 0.25rem 0.8rem; border-radius: 99px; font-size: 0.78rem; font-weight: 600; margin-bottom: 1rem; }
-  .price { font-family: 'Syne', sans-serif; font-size: 3rem; font-weight: 800; color: var(--gold); line-height: 1; }
+  .price { font-family: var(--font); font-size: 3rem; font-weight: 800; color: var(--gold); line-height: 1; }
   .price sub { font-size: 1.2rem; vertical-align: super; font-weight: 500; }
   .price-period { color: rgba(255,255,255,0.4); font-size: 0.85rem; margin-top: 0.3rem; margin-bottom: 1.5rem; }
   .pricing-features { list-style: none; text-align: left; display: flex; flex-direction: column; gap: 0.7rem; margin-bottom: 2rem; }
@@ -145,14 +153,15 @@
     padding: 2.5rem; display: flex; align-items: flex-start; gap: 2rem; margin-top: 2.5rem;
   }
   @media (max-width: 600px) { .about-card { flex-direction: column; } }
-  .avatar { width: 72px; height: 72px; min-width: 72px; border-radius: 50%; background: var(--ink); border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center; color: var(--gold); font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; }
-  .about-text h3 { font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 800; margin-bottom: 0.3rem; }
+  .avatar { width: 72px; height: 72px; min-width: 72px; border-radius: 50%; background: var(--ink); border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center; color: var(--gold); font-family: var(--font); font-size: 1.5rem; font-weight: 800; }
+  .about-text h3 { font-family: var(--font); font-size: 1.2rem; font-weight: 800; margin-bottom: 0.3rem; }
   .about-role { color: var(--gold-dark); font-size: 0.85rem; font-weight: 600; margin-bottom: 0.8rem; }
   .about-text p { color: var(--muted); font-size: 0.93rem; line-height: 1.7; }
 
   /* CONTACT */
   .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
-  @media (max-width: 500px) { .contact-grid { grid-template-columns: 1fr; } .hero-btns { flex-direction: column; align-items: center; } .nav-links { display: none; } }
+  @media (max-width: 500px) { .contact-grid { grid-template-columns: 1fr; } .hero-btns { flex-direction: column; align-items: center; } }
+  @media (max-width: 860px) { .nav-links { display: none; } }
   .contact-item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.2rem 1.5rem; display: flex; align-items: center; gap: 12px; }
   .contact-icon { width: 36px; height: 36px; background: rgba(245,196,0,0.12); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px; }
   .contact-item strong { display: block; font-size: 0.8rem; color: var(--muted); font-weight: 500; margin-bottom: 2px; }
@@ -174,6 +183,7 @@
   <div class="nav-links">
     <a href="#leistungen">Leistungen</a>
     <a href="#ezrechnung">ezRechnung</a>
+    <a href="ezrechnung-pro.html">ezRechnung Pro</a>
     <a href="#ueber">&#220;ber mich</a>
     <a href="#kontakt">Kontakt</a>
   </div>
@@ -181,9 +191,9 @@
 </nav>
 
 <div class="hero">
-  <div class="hero-badge">Software &middot; Webdesign &middot; 3D-Druck</div>
+  <div class="hero-badge">Software &middot; Webdesign</div>
   <h1>Ihr Partner f&uuml;r<br><em>digitale L&ouml;sungen</em><br>aus Deutschland</h1>
-  <p>Von professioneller Software &uuml;ber moderne Webseiten bis zum pr&auml;zisen 3D-Druck &ndash; Yavuz IT bietet alles aus einer Hand.</p>
+  <p>Von professioneller Software bis zur modernen Unternehmenswebseite &ndash; Yavuz IT bietet alles aus einer Hand.</p>
   <div class="hero-btns">
     <a href="#leistungen" class="btn-primary">Leistungen entdecken &rarr;</a>
     <a href="#kontakt" class="btn-secondary">&#9993; Kontakt aufnehmen</a>
@@ -193,7 +203,6 @@
 <div class="trust">
   <div class="trust-item">&#10003; Software-Entwicklung</div>
   <div class="trust-item">&#10003; Webdesign</div>
-  <div class="trust-item">&#10003; 3D-Druck</div>
   <div class="trust-item">&#10003; Made in Germany</div>
   <div class="trust-item">&#10003; DSGVO-konform</div>
 </div>
@@ -201,30 +210,30 @@
 <section id="leistungen">
   <div class="section-label">Leistungen</div>
   <h2>Was ich f&uuml;r Sie tue</h2>
-  <p>Drei Bereiche, ein Ansprechpartner &ndash; pers&ouml;nlich, schnell und zu fairen Preisen.</p>
-  <div class="features-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));">
+  <p>Software und Webseiten &ndash; pers&ouml;nlich, schnell und zu fairen Preisen.</p>
+  <div class="features-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
 
     <div class="feature-card">
       <div class="feature-icon">&#129534;</div>
-      <h3>Software</h3>
-      <p>Individuelle Windows-Programme und Tools &ndash; z.&nbsp;B. <strong>ezRechnung</strong> f&uuml;r XRechnung &amp; ZUGFeRD. Einmal kaufen, dauerhaft nutzen.</p>
-      <div style="display:flex;gap:0.6rem;flex-wrap:wrap;margin-top:0.8rem;">
+      <h3>ezRechnung</h3>
+      <p>Rechnungsprogramm f&uuml;r Windows: XRechnung &amp; ZUGFeRD f&uuml;r Einzelunternehmer und Freelancer. Einmal kaufen, dauerhaft nutzen.</p>
+      <div style="display:flex;gap:0.9rem;flex-wrap:wrap;margin-top:0.8rem;">
         <a href="#ezrechnung" style="font-size:0.85rem;font-weight:600;color:var(--gold-dark);">Mehr erfahren &rarr;</a>
         <a href="https://www.youtube.com/watch?v=m259v2C4a0o" target="_blank" style="font-size:0.85rem;font-weight:600;color:var(--muted);">&#9654; Demo ansehen</a>
       </div>
     </div>
 
     <div class="feature-card">
-      <div class="feature-icon">&#127760;</div>
-      <h3>Webdesign</h3>
-      <p>Professionelle Unternehmenswebseiten, Landingpages und Onlineshops &ndash; modern, mobiloptimiert und DSGVO-konform.</p>
-      <a href="#kontakt" style="display:inline-block;margin-top:0.8rem;font-size:0.85rem;font-weight:600;color:var(--gold-dark);">Anfrage senden &rarr;</a>
+      <div class="feature-icon">&#128119;</div>
+      <h3>ezRechnung Pro</h3>
+      <p>Die L&ouml;sung f&uuml;r Bauunternehmer und Handwerksbetriebe &ndash; individuell f&uuml;r Ihren Betrieb eingerichtet. Preis auf Anfrage.</p>
+      <a href="ezrechnung-pro.html" style="display:inline-block;margin-top:0.8rem;font-size:0.85rem;font-weight:600;color:var(--gold-dark);">Zur Pro-Seite &rarr;</a>
     </div>
 
     <div class="feature-card">
-      <div class="feature-icon">&#128736;</div>
-      <h3>3D-Druck</h3>
-      <p>Pr&auml;ziser FDM-Druck f&uuml;r Prototypen, Ersatzteile und individuelle Objekte in PLA, PETG und ABS.</p>
+      <div class="feature-icon">&#127760;</div>
+      <h3>Webdesign</h3>
+      <p>Professionelle Unternehmenswebseiten, Landingpages und Onlineshops &ndash; modern, mobiloptimiert und DSGVO-konform.</p>
       <a href="#kontakt" style="display:inline-block;margin-top:0.8rem;font-size:0.85rem;font-weight:600;color:var(--gold-dark);">Anfrage senden &rarr;</a>
     </div>
 
@@ -256,6 +265,7 @@
     <div class="product-info">
       <h3>ezRechnung</h3>
       <p>Das Programm f&uuml;r Windows, das Einzelunternehmer, Freelancer und kleine Betriebe bei der Erstellung rechtssicherer elektronischer Rechnungen unterst&uuml;tzt.</p>
+      <p style="margin-top:-0.6rem;font-size:0.85rem;">Bauunternehmer oder Handwerksbetrieb? Dann schauen Sie sich <a href="ezrechnung-pro.html" style="color:var(--gold);">ezRechnung Pro</a> an.</p>
       <ul class="check-list">
         <li>XRechnung f&uuml;r Beh&ouml;rden (PEPPOL/OZG)</li>
         <li>ZUGFeRD 2.0 f&uuml;r B2B-Kunden</li>

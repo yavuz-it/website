@@ -203,15 +203,6 @@
   .nav-dd-menu a { padding: 0.55rem 0.8rem; border-radius: 6px; white-space: nowrap; }
   .nav-dd-menu a:hover { background: var(--surface); }
  
-  /* REFERENZEN */
-  .ref-slider { overflow: hidden; margin-top: 2.5rem; -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent); }
-  .ref-track { display: flex; gap: 1rem; width: max-content; padding-right: 1rem; animation: ref-scroll 32s linear infinite; }
-  .ref-slider:hover .ref-track { animation-play-state: paused; }
-  @keyframes ref-scroll { to { transform: translateX(-50%); } }
-  @media (prefers-reduced-motion: reduce) { .ref-slider { overflow-x: auto; -webkit-mask-image: none; mask-image: none; } .ref-track { animation: none; } }
-  .ref-card { flex: 0 0 230px; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); height: 120px; display: flex; align-items: center; justify-content: center; padding: 1.2rem; transition: border-color 0.2s, transform 0.2s; }
-  .ref-card:hover { border-color: var(--gold); transform: translateY(-2px); }
-  .ref-card img { max-width: 100%; max-height: 68px; width: auto; height: auto; object-fit: contain; }
 </style>
 </head>
 <body>
@@ -227,7 +218,7 @@
         <a href="ezrechnung-pro.html" style="color:var(--gold-dark);">ezRechnung Pro</a>
       </div>
     </div>
-    <a href="#referenzen">Referenzen</a>
+    <a href="index.html#referenzen">Referenzen</a>
     <a href="index.html#ueber">&#220;ber mich</a>
     <a href="index.html#kontakt">Kontakt</a>
   </div>
@@ -283,27 +274,6 @@
     <span class="tag">Bauunternehmen</span><span class="tag">Elektro</span><span class="tag">Sanit&auml;r &amp; Heizung</span><span class="tag">Maler &amp; Lackierer</span><span class="tag">Dachdecker</span><span class="tag">Zimmerei</span><span class="tag">Garten- &amp; Landschaftsbau</span>
   </div>
 </div>
-</section>
- 
-<section id="referenzen">
-  <div class="section-label">Referenzen</div>
-  <h2>Diese Unternehmen vertrauen auf Yavuz IT</h2>
-  <div class="ref-slider" aria-label="Referenzen">
-    <div class="ref-track">
-    <div class="ref-card"><img src="referenzen/bb-montage-besirovic.png" alt="B&amp;B Montage Besirovic GmbH" loading="lazy"></div>
-    <div class="ref-card"><img src="referenzen/mdl-bau.png" alt="MDL Bau GmbH" loading="lazy"></div>
-    <div class="ref-card"><img src="referenzen/hausarztpraxis-duerrlewang.png" alt="Hausarztpraxis D&uuml;rrlewang" loading="lazy"></div>
-    <div class="ref-card"><img src="referenzen/7eleven-service-consulting.png" alt="7ELEVEN Service &amp; Consulting" loading="lazy"></div>
-    <div class="ref-card"><img src="referenzen/abba-bau.png" alt="ABBA Bau GmbH" loading="lazy"></div>
-    <div class="ref-card"><img src="referenzen/akyel-transport.png" alt="Akyel Transport &amp; Dienstleistungen" loading="lazy"></div>
-    <div class="ref-card" aria-hidden="true"><img src="referenzen/bb-montage-besirovic.png" alt="" data-alt="B&amp;B Montage Besirovic GmbH" loading="lazy"></div>
-    <div class="ref-card" aria-hidden="true"><img src="referenzen/mdl-bau.png" alt="" data-alt="MDL Bau GmbH" loading="lazy"></div>
-    <div class="ref-card" aria-hidden="true"><img src="referenzen/hausarztpraxis-duerrlewang.png" alt="" data-alt="Hausarztpraxis D&uuml;rrlewang" loading="lazy"></div>
-    <div class="ref-card" aria-hidden="true"><img src="referenzen/7eleven-service-consulting.png" alt="" data-alt="7ELEVEN Service &amp; Consulting" loading="lazy"></div>
-    <div class="ref-card" aria-hidden="true"><img src="referenzen/abba-bau.png" alt="" data-alt="ABBA Bau GmbH" loading="lazy"></div>
-    <div class="ref-card" aria-hidden="true"><img src="referenzen/akyel-transport.png" alt="" data-alt="Akyel Transport &amp; Dienstleistungen" loading="lazy"></div>
-    </div>
-  </div>
 </section>
  
 <section id="demo">
